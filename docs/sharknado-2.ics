@@ -7,6 +7,46 @@ X-WR-CALNAME:Spartans - Sharknado 2
 X-WR-TIMEZONE:America/Los_Angeles
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
+UID:460cee28-e46d-5196-bf3a-5e90b88c708d
+DTSTAMP:20261116T121937Z
+DTSTART;TZID=America/Los_Angeles:20261116T163000
+DTEND;TZID=America/Los_Angeles:20261116T173000
+SUMMARY:Sharknado 2 - Niyoosha
+DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
+LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa3b6bde-bd3c-5ea1-bbc2-c58a6c6c7a8d
+DTSTAMP:20261116T121937Z
+DTSTART;TZID=America/Los_Angeles:20261117T163000
+DTEND;TZID=America/Los_Angeles:20261117T173000
+SUMMARY:Sharknado 2 - Niyoosha
+DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
+LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f8de57e-335b-5eb8-97e9-394cf0d3fa21
+DTSTAMP:20261116T121937Z
+DTSTART;TZID=America/Los_Angeles:20261118T163000
+DTEND;TZID=America/Los_Angeles:20261118T173000
+SUMMARY:Sharknado 2 - Yoga
+DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
+LOCATION:LCHS MPR\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd593a9a-c4dc-5a2c-b9f2-6fe667d4e69c
+DTSTAMP:20261116T121937Z
+DTSTART;TZID=America/Los_Angeles:20261119T181500
+DTEND;TZID=America/Los_Angeles:20261119T190000
+SUMMARY:Sharknado 2 - Chris
+DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
+LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:31e19a8e-111b-5235-b004-4954f555e954
 DTSTAMP:20261109T122324Z
 DTSTART;TZID=America/Los_Angeles:20261109T163000
@@ -91,46 +131,6 @@ UID:03706dc1-fb22-569b-9b49-014b0c07a28e
 DTSTAMP:20261102T115348Z
 DTSTART;TZID=America/Los_Angeles:20261107T133000
 DTEND;TZID=America/Los_Angeles:20261107T141500
-SUMMARY:Sharknado 2 - David
-DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
-LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c8316d76-7b67-5d4f-850f-0539e71e9e68
-DTSTAMP:20261026T093217Z
-DTSTART;TZID=America/Los_Angeles:20261026T163000
-DTEND;TZID=America/Los_Angeles:20261026T173000
-SUMMARY:Sharknado 2 - Niyoosha
-DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
-LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:769155c2-6124-5439-86f8-7bb566fcb01d
-DTSTAMP:20261026T093217Z
-DTSTART;TZID=America/Los_Angeles:20261027T163000
-DTEND;TZID=America/Los_Angeles:20261027T173000
-SUMMARY:Sharknado 2 - Niyoosha
-DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
-LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3103ad21-d0cb-5548-aa04-e3843ab9ad07
-DTSTAMP:20261026T093217Z
-DTSTART;TZID=America/Los_Angeles:20261028T163000
-DTEND;TZID=America/Los_Angeles:20261028T173000
-SUMMARY:Sharknado 2 - Yoga
-DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
-LOCATION:LCHS MPR\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d1eee126-072c-5560-bd1a-5205de028a7c
-DTSTAMP:20261026T093217Z
-DTSTART;TZID=America/Los_Angeles:20261031T103000
-DTEND;TZID=America/Los_Angeles:20261031T111500
 SUMMARY:Sharknado 2 - David
 DESCRIPTION:Full practice schedule (times\, locations & weekly changes):\nhttps://www.gomotionapp.com/team/spartansla/page/our-team/practice-schedule-and-monthly-fees\n\nSchedule changes weekly\; confirm with your coach.
 LOCATION:La Canada High School\, 4463 Oak Grove Dr\, La Cañada Flintridge\, CA 91011
