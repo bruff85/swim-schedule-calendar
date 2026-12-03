@@ -14,6 +14,7 @@ Automated swim practice schedule calendar generator for Spartans of La Cañada s
 
 Each class has its own calendar subscription URL:
 
+- **Sharknado 1**: https://bruff85.github.io/swim-schedule-calendar/sharknado-1.ics
 - **Sharknado 2**: `https://bruff85.github.io/swim-schedule-calendar/sharknado-2.ics`
 - **Sharknado 3**: `https://bruff85.github.io/swim-schedule-calendar/sharknado-3.ics`
 
